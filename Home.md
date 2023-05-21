@@ -5,7 +5,7 @@
 
 </head>
 
-<body bg background="Complementos/Fondo5.JPG"> 
+<body bg color="purple"> 
 
 <div id="sfcj55x3kl24h8gz7kf6qy2jblswdh2lltr"></div><script type="text/javascript" src="https://counter10.optistats.ovh/private/counter.js?c=j55x3kl24h8gz7kf6qy2jblswdh2lltr&down=async" async></script><noscript><a href="https://www.contadorvisitasgratis.com" title="contador de visitas para mi pagina web"><img src="https://counter10.optistats.ovh/private/contadorvisitasgratis.php?c=j55x3kl24h8gz7kf6qy2jblswdh2lltr" border="0" title="contador de visitas para mi pagina web" alt="contador de visitas para mi pagina web"></a></noscript>
 
